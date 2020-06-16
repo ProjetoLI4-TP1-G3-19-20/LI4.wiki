@@ -1,0 +1,1 @@
+Esta secção é dedicada à explicação do funcionamento dos _Data Access Objects_.
